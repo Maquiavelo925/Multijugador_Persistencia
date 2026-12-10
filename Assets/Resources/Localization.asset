@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70685c1f0c3e7ec4095437bb5f652c9f, type: 3}
+  m_Name: Localization
+  m_EditorClassIdentifier: 
+  texts:
+  - key: login.title
+    es: "Iniciar sesi\xF3n"
+    en: Log in
+  - key: register.title
+    es: Crear cuenta
+    en: Create account
+  - key: login.button
+    es: Entrar
+    en: Log in
+  - key: register.button
+    es: Registrarse
+    en: Sign up
+  - key: toggle.toRegister
+    es: "\xBFNo tienes cuenta? Reg\xEDstrate"
+    en: No account? Sign up
+  - key: toggle.toLogin
+    es: "\xBFYa tienes cuenta? Inicia sesi\xF3n"
+    en: Already have an account? Log in
+  - key: ph.username
+    es: Usuario
+    en: Username
+  - key: ph.password
+    es: "Contrase\xF1a"
+    en: Password
+  - key: ph.email
+    es: Email
+    en: Email
+  - key: ph.displayName
+    es: Nombre visible
+    en: Display name
+  - key: checking
+    es: "Comprobando sesi\xF3n guardada..."
+    en: Checking saved session...
+  - key: connecting
+    es: Conectando...
+    en: Connecting...
+  - key: err.username
+    es: "Usuario: 3-20 caracteres (letras, n\xFAmeros o _)"
+    en: 'Username: 3-20 characters (letters, numbers or _)'
+  - key: err.email
+    es: "Email no v\xE1lido"
+    en: Invalid email
+  - key: err.password
+    es: "Contrase\xF1a: m\xEDnimo 8 caracteres, con letras y n\xFAmeros"
+    en: 'Password: at least 8 characters, with letters and numbers'
+  - key: err.noPassword
+    es: "Introduce la contrase\xF1a"
+    en: Enter your password
+  - key: prefs.title
+    es: <b>Preferencias (se guardan en la nube)</b>
+    en: <b>Preferences (saved to the cloud)</b>
+  - key: prefs.displayName
+    es: Nombre visible
+    en: Display name
+  - key: prefs.volume
+    es: Volumen
+    en: Volume
+  - key: prefs.language
+    es: Idioma
+    en: Language
+  - key: prefs.save
+    es: Guardar perfil
+    en: Save profile
+  - key: prefs.saved
+    es: Perfil guardado en la nube
+    en: Profile saved to the cloud
+  - key: play
+    es: Jugar partida (simulada)
+    en: Play match (simulated)
+  - key: logout
+    es: "Cerrar sesi\xF3n"
+    en: Log out
+  - key: hello
+    es: Hola, {0}
+    en: Hello, {0}
+  - key: stats
+    es: "Usuario: {0}   \xB7   Email: {1}\nNivel {2}   \xB7   XP {3}   \xB7   Partidas
+      {4}\nMejor puntuaci\xF3n {5}   \xB7   Total {6}\nCuenta creada: {7}   \xB7  
+      \xDAltimo acceso: {8}"
+    en: "User: {0}   \xB7   Email: {1}\nLevel {2}   \xB7   XP {3}   \xB7   Matches
+      {4}\nBest score {5}   \xB7   Total {6}\nCreated: {7}   \xB7   Last login: {8}"
+  - key: status.online
+    es: "\u25CF Conectado a la nube"
+    en: "\u25CF Connected to the cloud"
+  - key: status.offline
+    es: "\u25CF Sin conexi\xF3n (datos en cach\xE9)"
+    en: "\u25CF Offline (cached data)"
+  - key: status.pending
+    es: " \xB7 {0} pendiente(s)"
+    en: " \xB7 {0} pending"
+  - key: history.title
+    es: "<b>\xDAltimas partidas</b>"
+    en: <b>Recent matches</b>
+  - key: history.empty
+    es: "Todav\xEDa no has jugado."
+    en: You haven't played yet.
+  - key: history.offline
+    es: "(historial no disponible sin conexi\xF3n)"
+    en: (history unavailable offline)
+  - key: top.title
+    es: <b>Top jugadores</b>
+    en: <b>Top players</b>
+  - key: level.short
+    es: nv
+    en: lv
+  - key: match.result
+    es: 'Resultado: {0}/{1} en {2}s. {3}'
+    en: 'Result: {0}/{1} in {2}s. {3}'
+  - key: match.saved
+    es: 'Partida guardada: {0} puntos'
+    en: 'Match saved: {0} points'
+  - key: match.queued
+    es: "Sin conexi\xF3n: la partida se subir\xE1 cuando vuelva la red"
+    en: 'Offline: the match will be uploaded when the connection is back'
+  - key: net.error
+    es: "No se pudo conectar con el servidor ({0}). \xBFEst\xE1 arrancado? (server/iniciar-servidor.bat)"
+    en: Could not reach the server ({0}). Is it running? (server/iniciar-servidor.bat)
+  serverMessages:
+  - es: "Usuario o contrase\xF1a incorrectos"
+    en: Wrong username or password
+  - es: "Ese usuario o email ya est\xE1 registrado"
+    en: That username or email is already registered
+  - es: "Email no v\xE1lido"
+    en: Invalid email
+  - es: "Introduce usuario y contrase\xF1a"
+    en: Enter username and password
+  - es: "Sesi\xF3n caducada o no v\xE1lida"
+    en: Session expired or invalid
+  - es: Demasiados intentos. Prueba de nuevo en unos minutos.
+    en: Too many attempts. Try again in a few minutes.
+  - es: "La contrase\xF1a debe tener al menos 8 caracteres"
+    en: Password must be at least 8 characters
+  - es: "La contrase\xF1a debe tener letras y n\xFAmeros"
+    en: Password must contain letters and numbers
+  - es: El nombre visible debe tener entre 1 y 24 caracteres
+    en: Display name must be 1-24 characters
+  - es: Error interno del servidor
+    en: Internal server error
+  - es: Cuenta bloqueada
+    en: Account temporarily locked. Try again later.
